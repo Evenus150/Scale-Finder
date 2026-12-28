@@ -1,0 +1,58 @@
+body {
+    text-align: center;
+    align-content: center;
+}
+#scaletypes button{
+    font-size: 30px;
+    padding: 10px;
+    background-color: black;
+    color: rgb(255, 255, 255);
+}
+
+.pianocontainer {
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#color1 {
+    position: absolute;
+    top: 325px;
+    right: 453px;
+}
+
+#color2 {
+    position: absolute;
+    top: 325px;
+    right: 394px;
+}
+
+#color3 {
+    position: absolute;
+    top: 325px;
+    right: 338px;
+}
+
+#color4 {
+    position: absolute;
+    top: 325px;
+    right: 279px;
+}
+
+#color5 {
+    position: absolute;
+    top: 325px;
+    right: 221px;
+}
+
+#color6 {
+    position: absolute;
+    top: 325px;
+    right: 163px;
+}
+
+#color7 {
+    position: absolute;
+    top: 325px;
+    right: 106px;
+}
