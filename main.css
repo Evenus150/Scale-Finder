@@ -11,48 +11,58 @@ body {
 
 .pianocontainer {
     justify-content: center;
+    justify-self: center;
     align-items: center;
     position: relative;
+    max-width: 500px;
+    width: 500px;
+}
+
+
+.colors img {
+    transition: transform 0.5s ease-in-out;
 }
 
 #color1 {
     position: absolute;
-    top: 325px;
-    right: 453px;
+    top: 80%;
+    right: 89%;
+    
 }
 
 #color2 {
     position: absolute;
-    top: 325px;
-    right: 394px;
+    top: 80%;
+    right: 75%;
 }
 
 #color3 {
     position: absolute;
-    top: 325px;
-    right: 338px;
+    top: 80%;
+    right: 60%;
 }
 
 #color4 {
     position: absolute;
-    top: 325px;
-    right: 279px;
+    top: 80%;
+    right: 46%;
 }
 
 #color5 {
     position: absolute;
-    top: 325px;
-    right: 221px;
+    top: 80%;
+    right: 32.5%;
 }
 
 #color6 {
     position: absolute;
-    top: 325px;
-    right: 163px;
+    top: 80%;
+    right: 18%;
 }
 
 #color7 {
     position: absolute;
-    top: 325px;
-    right: 106px;
+    top: 80%;
+    right: 4%;
+    display: var(--visible);
 }
