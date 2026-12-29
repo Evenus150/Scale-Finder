@@ -19,7 +19,7 @@ const purple = document.getElementById('color6');
 const pink = document.getElementById('color7');
 
 
-button1.addEventListener('click',() => {
+button1.addEventListener('click',() => { //c major
     red.style.transform = '';
     orange.style.transform = '';
     yellow.style.transform = '';
@@ -29,7 +29,7 @@ button1.addEventListener('click',() => {
     pink.style.transform = '';
 });
 
-button2.addEventListener('click',() => {
+button2.addEventListener('click',() => { //c sharp major
     red.style.transform = 'translate(35px,-150px)';
     orange.style.transform = 'translate(36px,-150px)';
     yellow.style.transform = 'translate(68px)';
@@ -39,7 +39,7 @@ button2.addEventListener('click',() => {
     pink.style.transform = 'translate(-425px)';
 });
 
-button3.addEventListener('click',() => {
+button3.addEventListener('click',() => { //d maj
     red.style.transform = 'translate(69px)';
     orange.style.transform = 'translate(69px)';
     yellow.style.transform = 'translate(103px,-150px)';
@@ -49,12 +49,62 @@ button3.addEventListener('click',() => {
     pink.style.transform = 'translate(-390px,-150px)';
 });
 
-button4.addEventListener('click',() => {
+button4.addEventListener('click',() => { //e flat maj
     red.style.transform = 'translate(106px,-150px)';
     orange.style.transform = 'translate(145px)';
     yellow.style.transform = 'translate(138px)';
     green.style.transform = 'translate(104px,-150px)';
     blue.style.transform = 'translate(107px,-150px)';
-    purple.style.transform = 'translate(69px)';
+    purple.style.transform = 'translate(-355px)';
     pink.style.transform = 'translate(-353px)';
+});
+
+button5.addEventListener('click',() => { // e maj
+    red.style.transform = 'translate(143px)';
+    orange.style.transform = 'translate(179px,-150px)';
+    yellow.style.transform = 'translate(174px,-150px)';
+    green.style.transform = 'translate(140px)';
+    blue.style.transform = 'translate(143px)';
+    purple.style.transform = 'translate(-320px,-150px)';
+    pink.style.transform = 'translate(-318px,-150px)';
+});
+
+button6.addEventListener('click',() => { // f maj
+    red.style.transform = 'translate(214px)';
+    orange.style.transform = 'translate(214px)';
+    yellow.style.transform = 'translate(210px)';
+    green.style.transform = 'translate(174px,-150px)';
+    blue.style.transform = 'translate(-284px)';
+    purple.style.transform = 'translate(-284px)';
+    pink.style.transform = 'translate(-283px)';
+});
+
+button7.addEventListener('click',() => { // f sharp maj
+    red.style.transform = 'translate(248px,-150px)';
+    orange.style.transform = 'translate(248px,-150px)';
+    yellow.style.transform = 'translate(245px,-150px)';
+    green.style.transform = 'translate(211px)';
+    blue.style.transform = 'translate(-248px,-150px)';
+    purple.style.transform = 'translate(-248px,-150px)';
+    pink.style.transform = 'translate(-213px)';
+});
+
+button8.addEventListener('click',() => { // g maj
+    red.style.transform = 'translate(283px)';
+    orange.style.transform = 'translate(283px)';
+    yellow.style.transform = 'translate(279px)';
+    green.style.transform = 'translate(-212px)';
+    blue.style.transform = 'translate(-211px)';
+    purple.style.transform = 'translate(-211px)';
+    pink.style.transform = 'translate(-177px,-150px)';
+});
+
+button9.addEventListener('click',() => { // a flat maj
+    red.style.transform = 'translate(283px)';
+    orange.style.transform = 'translate(283px)';
+    yellow.style.transform = 'translate(279px)';
+    green.style.transform = 'translate(-212px)';
+    blue.style.transform = 'translate(-211px)';
+    purple.style.transform = 'translate(-211px)';
+    pink.style.transform = 'translate(-177px,-150px)';
 });
