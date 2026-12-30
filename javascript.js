@@ -45,7 +45,7 @@ button1.addEventListener('click',() => { //c major
     blue.style.transform = '';
     purple.style.transform = '';
     pink.style.transform = '';
-    text.textContent = 'C Major: C  D  E  F  G  A  B'
+    text.textContent = 'C Major: C  D  E  F  G  A  B  C'
 });
 
 button2.addEventListener('click',() => { //c sharp major
@@ -56,7 +56,7 @@ button2.addEventListener('click',() => { //c sharp major
     blue.style.transform = 'translate(36px,-150px)';
     purple.style.transform = 'translate(35px, -150px)';
     pink.style.transform = 'translate(-425px)';
-    text.textContent = 'C Sharp Major: C#  D#  E#(F)  F#  G#  A#  B#(C)'
+    text.textContent = 'C Sharp Major: C#  D#  E#(F)  F#  G#  A#  B#(C)  C#'
 });
 
 button3.addEventListener('click',() => { //d maj
@@ -67,7 +67,7 @@ button3.addEventListener('click',() => { //d maj
     blue.style.transform = 'translate(71px)';
     purple.style.transform = 'translate(69px)';
     pink.style.transform = 'translate(-390px,-150px)';
-    text.textContent = 'D Major: D  E  F#  G  A  B  C# '
+    text.textContent = 'D Major: D  E  F#  G  A  B  C#  D'
 });
 
 
@@ -79,7 +79,7 @@ button4.addEventListener('click',() => { //e flat maj
     blue.style.transform = 'translate(107px,-150px)';
     purple.style.transform = 'translate(-355px)';
     pink.style.transform = 'translate(-353px)';
-    text.textContent = 'E Flat Major: Eb  F  G  Ab  Bb  D '
+    text.textContent = 'E Flat Major: Eb  F  G  Ab  Bb  C  D  Eb'
 });
 
 button5.addEventListener('click',() => { // e maj
@@ -90,6 +90,7 @@ button5.addEventListener('click',() => { // e maj
     blue.style.transform = 'translate(143px)';
     purple.style.transform = 'translate(-320px,-150px)';
     pink.style.transform = 'translate(-318px,-150px)';
+    text.textContent = 'E Major: E  F#  G#  A  B  C#  D#  E'
 });
 
 button6.addEventListener('click',() => { // f maj
@@ -100,6 +101,7 @@ button6.addEventListener('click',() => { // f maj
     blue.style.transform = 'translate(-284px)';
     purple.style.transform = 'translate(-284px)';
     pink.style.transform = 'translate(-283px)';
+    text.textContent = 'F Major: F  G  A  Bb  C  D  E  F'
 });
 
 button7.addEventListener('click',() => { // f sharp maj
@@ -110,6 +112,7 @@ button7.addEventListener('click',() => { // f sharp maj
     blue.style.transform = 'translate(-248px,-150px)';
     purple.style.transform = 'translate(-248px,-150px)';
     pink.style.transform = 'translate(-213px)';
+    text.textContent = 'F Sharp Major: F#  G#  A#  B  C#  D#  E#(F)  F#'
 });
 
 button8.addEventListener('click',() => { // g maj
@@ -120,6 +123,7 @@ button8.addEventListener('click',() => { // g maj
     blue.style.transform = 'translate(-211px)';
     purple.style.transform = 'translate(-211px)';
     pink.style.transform = 'translate(-177px,-150px)';
+    text.textContent = 'G Major: G  A  B  C  D  E  F#  G'
 });
 
 button9.addEventListener('click',() => { // a flat maj
@@ -130,6 +134,7 @@ button9.addEventListener('click',() => { // a flat maj
     blue.style.transform = 'translate(-176px,-150px)';
     purple.style.transform = 'translate(-143px)';
     pink.style.transform = 'translate(-143px)';
+    text.textContent = 'A Flat Major: Ab  Bb  C  Db  Eb  F  G  Ab'
 });
 
 button10.addEventListener('click',() => { // a maj
@@ -140,6 +145,7 @@ button10.addEventListener('click',() => { // a maj
     blue.style.transform = 'translate(-140px)';
     purple.style.transform = 'translate(-108px,-150px)';
     pink.style.transform = 'translate(-105px,-150px)';
+    text.textContent = 'A Major: A  B  C#  D  E  F#  G#  A'
 });
 
 button11.addEventListener('click',() => { // b flat maj
@@ -150,6 +156,7 @@ button11.addEventListener('click',() => { // b flat maj
     blue.style.transform = 'translate(-70px)';
     purple.style.transform = 'translate(-70px)';
     pink.style.transform = 'translate(-70px)';
+    text.textContent = 'B Flat Major: Bb  C  D  Eb  F  G  A  Bb'
 });
 
 button12.addEventListener('click',() => { // b maj
@@ -160,4 +167,5 @@ button12.addEventListener('click',() => { // b maj
     blue.style.transform = 'translate(-34px,-150px)';
     purple.style.transform = 'translate(-34px,-150px)';
     pink.style.transform = 'translate(-34px,-150px)';
+    text.textContent = 'B Major: B  C#  D#  E  F#  G#  A#  B'
 });
