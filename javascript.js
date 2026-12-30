@@ -11,6 +11,19 @@ const button10 = document.getElementById('10');
 const button11 = document.getElementById('11');
 const button12 = document.getElementById('12');
 
+const button13 = document.getElementById('13');
+const button14 = document.getElementById('14');
+const button15 = document.getElementById('15');
+const button16 = document.getElementById('16');
+const button17 = document.getElementById('17');
+const button18 = document.getElementById('18');
+const button19 = document.getElementById('19');
+const button20 = document.getElementById('20');
+const button21 = document.getElementById('21');
+const button22 = document.getElementById('22');
+const button23 = document.getElementById('23');
+const button24 = document.getElementById('24');
+
 const red = document.getElementById('color1');
 const orange = document.getElementById('color2');
 const yellow = document.getElementById('color3');
@@ -168,4 +181,146 @@ button12.addEventListener('click',() => { // b maj
     purple.style.transform = 'translate(-34px,-150px)';
     pink.style.transform = 'translate(-34px,-150px)';
     text.textContent = 'B Major: B  C#  D#  E  F#  G#  A#  B'
+});
+
+// MINOR SCALES
+
+
+button13.addEventListener('click',() => { //c minor
+
+    red.style.transform = 'translate(106px,-150px)';
+    orange.style.transform = 'translate(145px)';
+    yellow.style.transform = 'translate(138px)';
+    green.style.transform = 'translate(104px,-150px)';
+    blue.style.transform = 'translate(107px,-150px)';
+    purple.style.transform = 'translate(-355px)';
+    pink.style.transform = 'translate(-353px)';
+    text.textContent = 'E Flat Major: Eb  F  G  Ab  Bb  C  D  Eb'
+});
+
+button14.addEventListener('click',() => { //d minor
+
+    red.style.transform = 'translate(214px)';
+    orange.style.transform = 'translate(214px)';
+    yellow.style.transform = 'translate(210px)';
+    green.style.transform = 'translate(174px,-150px)';
+    blue.style.transform = 'translate(-284px)';
+    purple.style.transform = 'translate(-284px)';
+    pink.style.transform = 'translate(-283px)';
+    text.textContent = 'F Major: F  G  A  Bb  C  D  E  F'
+});
+
+button15.addEventListener('click',() => { //e min
+    red.style.transform = 'translate(283px)';
+    orange.style.transform = 'translate(283px)';
+    yellow.style.transform = 'translate(279px)';
+    green.style.transform = 'translate(-212px)';
+    blue.style.transform = 'translate(-211px)';
+    purple.style.transform = 'translate(-211px)';
+    pink.style.transform = 'translate(-177px,-150px)';
+    text.textContent = 'G Major: G  A  B  C  D  E  F#  G'
+});
+
+
+button16.addEventListener('click',() => { //f min
+    red.style.transform = 'translate(320px,-150px)';
+    orange.style.transform = 'translate(320px,-150px)';
+    yellow.style.transform = 'translate(-163px)';
+    green.style.transform = 'translate(-180px,-150px)';
+    blue.style.transform = 'translate(-176px,-150px)';
+    purple.style.transform = 'translate(-143px)';
+    pink.style.transform = 'translate(-143px)';
+    text.textContent = 'A Flat Major: Ab  Bb  C  Db  Eb  F  G  Ab'
+});
+
+button17.addEventListener('click',() => { // g min
+
+    red.style.transform = 'translate(390px,-150px)';
+    orange.style.transform = 'translate(-70px)';
+    yellow.style.transform = 'translate(-73px)';
+    green.style.transform = 'translate(-109px,-150px)';
+    blue.style.transform = 'translate(-70px)';
+    purple.style.transform = 'translate(-70px)';
+    pink.style.transform = 'translate(-70px)';
+    text.textContent = 'B Flat Major: Bb  C  D  Eb  F  G  A  Bb'
+});
+
+button18.addEventListener('click',() => { // a min
+    red.style.transform = '';
+    orange.style.transform = '';
+    yellow.style.transform = '';
+    green.style.transform = '';
+    blue.style.transform = '';
+    purple.style.transform = '';
+    pink.style.transform = '';
+    text.textContent = 'C Major: C  D  E  F  G  A  B  C'
+    
+});
+
+button19.addEventListener('click',() => { // b min
+    red.style.transform = 'translate(69px)';
+    orange.style.transform = 'translate(69px)';
+    yellow.style.transform = 'translate(103px,-150px)';
+    green.style.transform = 'translate(69px)';
+    blue.style.transform = 'translate(71px)';
+    purple.style.transform = 'translate(69px)';
+    pink.style.transform = 'translate(-390px,-150px)';
+    text.textContent = 'D Major: D  E  F#  G  A  B  C#  D'
+});
+
+button20.addEventListener('click',() => { // c sharp min
+
+    red.style.transform = 'translate(143px)';
+    orange.style.transform = 'translate(179px,-150px)';
+    yellow.style.transform = 'translate(174px,-150px)';
+    green.style.transform = 'translate(140px)';
+    blue.style.transform = 'translate(143px)';
+    purple.style.transform = 'translate(-320px,-150px)';
+    pink.style.transform = 'translate(-318px,-150px)';
+    text.textContent = 'E Major: E  F#  G#  A  B  C#  D#  E'
+});
+
+button21.addEventListener('click',() => { // e flat min
+    red.style.transform = 'translate(248px,-150px)';
+    orange.style.transform = 'translate(248px,-150px)';
+    yellow.style.transform = 'translate(245px,-150px)';
+    green.style.transform = 'translate(211px)';
+    blue.style.transform = 'translate(-248px,-150px)';
+    purple.style.transform = 'translate(-248px,-150px)';
+    pink.style.transform = 'translate(-213px)';
+    text.textContent = 'F Sharp Major: F#  G#  A#  B  C#  D#  E#(F)  F#'
+});
+
+button22.addEventListener('click',() => { // a maj
+    red.style.transform = 'translate(356px)';
+    orange.style.transform = 'translate(356px)';
+    yellow.style.transform = 'translate(-110px,-150px)';
+    green.style.transform = 'translate(-143px)';
+    blue.style.transform = 'translate(-140px)';
+    purple.style.transform = 'translate(-108px,-150px)';
+    pink.style.transform = 'translate(-105px,-150px)';
+    text.textContent = 'A Major: A  B  C#  D  E  F#  G#  A'
+});
+
+button23.addEventListener('click',() => { // b flat maj
+    red.style.transform = 'translate(427px)';
+    orange.style.transform = 'translate(-34px,-150px)';
+    yellow.style.transform = 'translate(-38px,-150px)';
+    green.style.transform = 'translate(-71px)';
+    blue.style.transform = 'translate(-34px,-150px)';
+    purple.style.transform = 'translate(-34px,-150px)';
+    pink.style.transform = 'translate(-34px,-150px)';
+    text.textContent = 'B Major: B  C#  D#  E  F#  G#  A#  B'
+
+});
+
+button24.addEventListener('click',() => { // b maj
+    red.style.transform = 'translate(35px,-150px)';
+    orange.style.transform = 'translate(36px,-150px)';
+    yellow.style.transform = 'translate(68px)';
+    green.style.transform = 'translate(33px,-150px)';
+    blue.style.transform = 'translate(36px,-150px)';
+    purple.style.transform = 'translate(35px, -150px)';
+    pink.style.transform = 'translate(-425px)';
+    text.textContent = 'C Sharp Major: C#  D#  E#(F)  F#  G#  A#  B#(C)  C#'
 });
