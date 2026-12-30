@@ -19,6 +19,23 @@ const blue = document.getElementById('color5');
 const purple = document.getElementById('color6');
 const pink = document.getElementById('color7');
 
+const major = document.getElementById('major');
+const minor = document.getElementById('minor');
+
+const text = document.getElementById('scaletext');
+
+major.addEventListener("click",()=> {
+    majorbuttons.style.display = 'inline'
+    minorbuttons.style.display = 'none'
+    major.style.backgroundColor = 'rgb(88, 88, 88)'
+    minor.style.backgroundColor = 'rgb(0, 0, 0)'
+})
+minor.addEventListener("click",()=> {
+    majorbuttons.style.display = 'none'
+    minorbuttons.style.display = 'inline'
+    minor.style.backgroundColor = 'rgb(88, 88, 88)'
+    major.style.backgroundColor = 'rgb(0, 0, 0)'
+})
 
 button1.addEventListener('click',() => { //c major
     red.style.transform = '';
@@ -28,6 +45,7 @@ button1.addEventListener('click',() => { //c major
     blue.style.transform = '';
     purple.style.transform = '';
     pink.style.transform = '';
+    text.textContent = 'C Major: C  D  E  F  G  A  B'
 });
 
 button2.addEventListener('click',() => { //c sharp major
@@ -38,6 +56,7 @@ button2.addEventListener('click',() => { //c sharp major
     blue.style.transform = 'translate(36px,-150px)';
     purple.style.transform = 'translate(35px, -150px)';
     pink.style.transform = 'translate(-425px)';
+    text.textContent = 'C Sharp Major: C#  D#  E#(F)  F#  G#  A#  B#(C)'
 });
 
 button3.addEventListener('click',() => { //d maj
@@ -48,7 +67,9 @@ button3.addEventListener('click',() => { //d maj
     blue.style.transform = 'translate(71px)';
     purple.style.transform = 'translate(69px)';
     pink.style.transform = 'translate(-390px,-150px)';
+    text.textContent = 'D Major: D  E  F#  G  A  B  C# '
 });
+
 
 button4.addEventListener('click',() => { //e flat maj
     red.style.transform = 'translate(106px,-150px)';
@@ -58,6 +79,7 @@ button4.addEventListener('click',() => { //e flat maj
     blue.style.transform = 'translate(107px,-150px)';
     purple.style.transform = 'translate(-355px)';
     pink.style.transform = 'translate(-353px)';
+    text.textContent = 'E Flat Major: Eb  F  G  Ab  Bb  D '
 });
 
 button5.addEventListener('click',() => { // e maj
