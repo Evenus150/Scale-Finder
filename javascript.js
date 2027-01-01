@@ -37,17 +37,41 @@ const minor = document.getElementById('minor');
 
 const text = document.getElementById('scaletext');
 
+const arm = document.getElementById('arm');
+
 major.addEventListener("click",()=> {
     majorbuttons.style.display = 'inline'
     minorbuttons.style.display = 'none'
     major.style.backgroundColor = 'rgb(88, 88, 88)'
     minor.style.backgroundColor = 'rgb(0, 0, 0)'
+    minortext.style.display = 'none'
+
+    red.style.transform = '';
+    orange.style.transform = '';
+    yellow.style.transform = '';
+    green.style.transform = '';
+    blue.style.transform = '';
+    purple.style.transform = '';
+    pink.style.transform = '';
+    text.textContent = 'C Major: C  D  E  F  G  A  B  C'
+    setKey(0)
 })
 minor.addEventListener("click",()=> {
     majorbuttons.style.display = 'none'
     minorbuttons.style.display = 'inline'
     minor.style.backgroundColor = 'rgb(88, 88, 88)'
     major.style.backgroundColor = 'rgb(0, 0, 0)'
+    minortext.style.display = 'inline'
+
+    red.style.transform = 'translate(106px,-150px)';
+    orange.style.transform = 'translate(145px)';
+    yellow.style.transform = 'translate(138px)';
+    green.style.transform = 'translate(104px,-150px)';
+    blue.style.transform = 'translate(107px,-150px)';
+    purple.style.transform = 'translate(-355px)';
+    pink.style.transform = 'translate(-353px)';
+    text.textContent = 'C Minor:  C  D  Eb  F  G  Ab  Bb  C'
+    setKey(9)
 })
 
 button1.addEventListener('click',() => { //c major
@@ -59,6 +83,7 @@ button1.addEventListener('click',() => { //c major
     purple.style.transform = '';
     pink.style.transform = '';
     text.textContent = 'C Major: C  D  E  F  G  A  B  C'
+    setKey(0)
 });
 
 button2.addEventListener('click',() => { //c sharp major
@@ -70,6 +95,7 @@ button2.addEventListener('click',() => { //c sharp major
     purple.style.transform = 'translate(35px, -150px)';
     pink.style.transform = 'translate(-425px)';
     text.textContent = 'C Sharp Major: C#  D#  E#(F)  F#  G#  A#  B#(C)  C#'
+    setKey(7)
 });
 
 button3.addEventListener('click',() => { //d maj
@@ -81,6 +107,7 @@ button3.addEventListener('click',() => { //d maj
     purple.style.transform = 'translate(69px)';
     pink.style.transform = 'translate(-390px,-150px)';
     text.textContent = 'D Major: D  E  F#  G  A  B  C#  D'
+    setKey(2)
 });
 
 
@@ -93,6 +120,7 @@ button4.addEventListener('click',() => { //e flat maj
     purple.style.transform = 'translate(-355px)';
     pink.style.transform = 'translate(-353px)';
     text.textContent = 'E Flat Major: Eb  F  G  Ab  Bb  C  D  Eb'
+    setKey(9)
 });
 
 button5.addEventListener('click',() => { // e maj
@@ -104,6 +132,7 @@ button5.addEventListener('click',() => { // e maj
     purple.style.transform = 'translate(-320px,-150px)';
     pink.style.transform = 'translate(-318px,-150px)';
     text.textContent = 'E Major: E  F#  G#  A  B  C#  D#  E'
+    setKey(4)
 });
 
 button6.addEventListener('click',() => { // f maj
@@ -115,6 +144,7 @@ button6.addEventListener('click',() => { // f maj
     purple.style.transform = 'translate(-284px)';
     pink.style.transform = 'translate(-283px)';
     text.textContent = 'F Major: F  G  A  Bb  C  D  E  F'
+    setKey(11)
 });
 
 button7.addEventListener('click',() => { // f sharp maj
@@ -126,6 +156,7 @@ button7.addEventListener('click',() => { // f sharp maj
     purple.style.transform = 'translate(-248px,-150px)';
     pink.style.transform = 'translate(-213px)';
     text.textContent = 'F Sharp Major: F#  G#  A#  B  C#  D#  E#(F)  F#'
+    setKey(6)
 });
 
 button8.addEventListener('click',() => { // g maj
@@ -137,6 +168,7 @@ button8.addEventListener('click',() => { // g maj
     purple.style.transform = 'translate(-211px)';
     pink.style.transform = 'translate(-177px,-150px)';
     text.textContent = 'G Major: G  A  B  C  D  E  F#  G'
+    setKey(1)
 });
 
 button9.addEventListener('click',() => { // a flat maj
@@ -148,6 +180,7 @@ button9.addEventListener('click',() => { // a flat maj
     purple.style.transform = 'translate(-143px)';
     pink.style.transform = 'translate(-143px)';
     text.textContent = 'A Flat Major: Ab  Bb  C  Db  Eb  F  G  Ab'
+    setKey(8)
 });
 
 button10.addEventListener('click',() => { // a maj
@@ -159,6 +192,7 @@ button10.addEventListener('click',() => { // a maj
     purple.style.transform = 'translate(-108px,-150px)';
     pink.style.transform = 'translate(-105px,-150px)';
     text.textContent = 'A Major: A  B  C#  D  E  F#  G#  A'
+    setKey(3)
 });
 
 button11.addEventListener('click',() => { // b flat maj
@@ -170,6 +204,7 @@ button11.addEventListener('click',() => { // b flat maj
     purple.style.transform = 'translate(-70px)';
     pink.style.transform = 'translate(-70px)';
     text.textContent = 'B Flat Major: Bb  C  D  Eb  F  G  A  Bb'
+    setKey(10)
 });
 
 button12.addEventListener('click',() => { // b maj
@@ -181,13 +216,13 @@ button12.addEventListener('click',() => { // b maj
     purple.style.transform = 'translate(-34px,-150px)';
     pink.style.transform = 'translate(-34px,-150px)';
     text.textContent = 'B Major: B  C#  D#  E  F#  G#  A#  B'
+    setKey(5)
 });
 
 // MINOR SCALES
 
 
 button13.addEventListener('click',() => { //c minor
-
     red.style.transform = 'translate(106px,-150px)';
     orange.style.transform = 'translate(145px)';
     yellow.style.transform = 'translate(138px)';
@@ -195,7 +230,8 @@ button13.addEventListener('click',() => { //c minor
     blue.style.transform = 'translate(107px,-150px)';
     purple.style.transform = 'translate(-355px)';
     pink.style.transform = 'translate(-353px)';
-    text.textContent = 'E Flat Major: Eb  F  G  Ab  Bb  C  D  Eb'
+    text.textContent = 'C Minor:  C  D  Eb  F  G  Ab  Bb  C'
+    setKey(9)
 });
 
 button14.addEventListener('click',() => { //d minor
@@ -207,7 +243,8 @@ button14.addEventListener('click',() => { //d minor
     blue.style.transform = 'translate(-284px)';
     purple.style.transform = 'translate(-284px)';
     pink.style.transform = 'translate(-283px)';
-    text.textContent = 'F Major: F  G  A  Bb  C  D  E  F'
+    text.textContent = 'D Minor: D  E  F  G  A  Bb  C  D'
+    setKey(11)
 });
 
 button15.addEventListener('click',() => { //e min
@@ -218,7 +255,8 @@ button15.addEventListener('click',() => { //e min
     blue.style.transform = 'translate(-211px)';
     purple.style.transform = 'translate(-211px)';
     pink.style.transform = 'translate(-177px,-150px)';
-    text.textContent = 'G Major: G  A  B  C  D  E  F#  G'
+    text.textContent = 'E Minor: E  F#  G  A  B  C  D  E'
+    setKey(1)
 });
 
 
@@ -230,7 +268,8 @@ button16.addEventListener('click',() => { //f min
     blue.style.transform = 'translate(-176px,-150px)';
     purple.style.transform = 'translate(-143px)';
     pink.style.transform = 'translate(-143px)';
-    text.textContent = 'A Flat Major: Ab  Bb  C  Db  Eb  F  G  Ab'
+    text.textContent = 'F Minor: F  G  Ab  Bb  C  Db  Eb  F'
+    setKey(8)
 });
 
 button17.addEventListener('click',() => { // g min
@@ -242,7 +281,8 @@ button17.addEventListener('click',() => { // g min
     blue.style.transform = 'translate(-70px)';
     purple.style.transform = 'translate(-70px)';
     pink.style.transform = 'translate(-70px)';
-    text.textContent = 'B Flat Major: Bb  C  D  Eb  F  G  A  Bb'
+    text.textContent = 'G Minor: G  A  Bb  C  D  Eb  F  G'
+    setKey(10)
 });
 
 button18.addEventListener('click',() => { // a min
@@ -253,7 +293,8 @@ button18.addEventListener('click',() => { // a min
     blue.style.transform = '';
     purple.style.transform = '';
     pink.style.transform = '';
-    text.textContent = 'C Major: C  D  E  F  G  A  B  C'
+    text.textContent = 'A Minor: A  B  C  D  E  F  G  A'
+    setKey(0)
     
 });
 
@@ -265,7 +306,8 @@ button19.addEventListener('click',() => { // b min
     blue.style.transform = 'translate(71px)';
     purple.style.transform = 'translate(69px)';
     pink.style.transform = 'translate(-390px,-150px)';
-    text.textContent = 'D Major: D  E  F#  G  A  B  C#  D'
+    text.textContent = 'B Minor: B  C#  D  E  F#  G  A  B'
+    setKey(2)
 });
 
 button20.addEventListener('click',() => { // c sharp min
@@ -277,7 +319,8 @@ button20.addEventListener('click',() => { // c sharp min
     blue.style.transform = 'translate(143px)';
     purple.style.transform = 'translate(-320px,-150px)';
     pink.style.transform = 'translate(-318px,-150px)';
-    text.textContent = 'E Major: E  F#  G#  A  B  C#  D#  E'
+    text.textContent = 'C Sharp Major: C#  D#  E#(F)  F#  G#  A#  B#(C)  C#'
+    setKey(4)
 });
 
 button21.addEventListener('click',() => { // e flat min
@@ -288,10 +331,11 @@ button21.addEventListener('click',() => { // e flat min
     blue.style.transform = 'translate(-248px,-150px)';
     purple.style.transform = 'translate(-248px,-150px)';
     pink.style.transform = 'translate(-213px)';
-    text.textContent = 'F Sharp Major: F#  G#  A#  B  C#  D#  E#(F)  F#'
+    text.textContent = 'E Flat Minor: Eb  F  Gb  Ab  Bb  Cb(B)  Db  Eb'
+    setKey(6)
 });
 
-button22.addEventListener('click',() => { // a maj
+button22.addEventListener('click',() => { // f sharp min
     red.style.transform = 'translate(356px)';
     orange.style.transform = 'translate(356px)';
     yellow.style.transform = 'translate(-110px,-150px)';
@@ -299,10 +343,11 @@ button22.addEventListener('click',() => { // a maj
     blue.style.transform = 'translate(-140px)';
     purple.style.transform = 'translate(-108px,-150px)';
     pink.style.transform = 'translate(-105px,-150px)';
-    text.textContent = 'A Major: A  B  C#  D  E  F#  G#  A'
+    text.textContent = 'F Sharp Minor: F#  G#  A  B  C#  D#  E#(F)  F#'
+    setKey(3)
 });
 
-button23.addEventListener('click',() => { // b flat maj
+button23.addEventListener('click',() => { // a flat min
     red.style.transform = 'translate(427px)';
     orange.style.transform = 'translate(-34px,-150px)';
     yellow.style.transform = 'translate(-38px,-150px)';
@@ -310,11 +355,12 @@ button23.addEventListener('click',() => { // b flat maj
     blue.style.transform = 'translate(-34px,-150px)';
     purple.style.transform = 'translate(-34px,-150px)';
     pink.style.transform = 'translate(-34px,-150px)';
-    text.textContent = 'B Major: B  C#  D#  E  F#  G#  A#  B'
+    text.textContent = 'A Flat Minor: Ab  Bb  C  Db  Eb  F  G  Ab'
+    setKey(5)
 
 });
 
-button24.addEventListener('click',() => { // b maj
+button24.addEventListener('click',() => { // b flat min
     red.style.transform = 'translate(35px,-150px)';
     orange.style.transform = 'translate(36px,-150px)';
     yellow.style.transform = 'translate(68px)';
@@ -323,4 +369,11 @@ button24.addEventListener('click',() => { // b maj
     purple.style.transform = 'translate(35px, -150px)';
     pink.style.transform = 'translate(-425px)';
     text.textContent = 'C Sharp Major: C#  D#  E#(F)  F#  G#  A#  B#(C)  C#'
+    setKey(7)
 });
+
+//circle of fifths
+
+function setKey(index) {
+    arm.style.transform = `translateX(-50%) rotate(${index * 30}deg)`;
+  }
